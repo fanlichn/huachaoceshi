@@ -1,0 +1,6 @@
+{
+  "name": "短信通话清理",
+  "description": "原生 Android 短信与通话记录权限管理、数量统计与安全清理工具",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
